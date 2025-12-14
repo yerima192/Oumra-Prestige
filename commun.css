@@ -1,0 +1,168 @@
+ body {
+     font-family: 'Playfair Display', serif;
+ }
+
+ .gradient1 {
+     background: linear-gradient(135deg, #C08A04, #E0A90A);
+ }
+
+ .gradient2 {
+     background: linear-gradient(135deg, #4E5B67, #6B7885);
+ }
+
+ .gradient1:hover {
+     background: linear-gradient(135deg, #A97703, #C08A04);
+ }
+
+ .gradient2:hover {
+     background: linear-gradient(135deg, #3F4A54, #4E5B67);
+ }
+
+ header {
+
+     width: 100%;
+     height: 45vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+     background-color: #E0A90A;
+
+ }
+
+ .overlay:hover {
+     color: #A97703 !important;
+     font-weight: bold !important;
+
+ }
+
+ .image {
+     max-width: 600px !important;
+     width: 100%;
+     height: 600px;
+     overflow: hidden;
+     border-radius: 20px;
+ }
+
+ .image img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     transition: all ease 0.4s;
+
+ }
+
+ .image img:hover {
+     transform: scale(1.2);
+     cursor: pointer;
+
+ }
+
+ .hover-icon {
+     display: inline-block;
+     transition: transform 0.4s ease;
+ }
+
+ .hover-icon:hover {
+     transform: scale(1.2);
+     cursor: pointer;
+ }
+
+ .taille-icon {
+     width: 60px;
+     height: 60px;
+     border-radius: 50%;
+     font-size: 1.6rem;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+
+
+ }
+.custom-checkbox input[type="checkbox"] {
+    width: 24px;       /* largeur */
+    height: 18px;      /* hauteur */
+    cursor: pointer;   /* curseur pointeur */
+}
+
+.custom-checkbox div {
+    margin-left: 8px;
+}
+
+  /* HERO */
+    .hero {
+      background: linear-gradient(90deg, #c98b00, #e4aa05);
+      color: #fff;
+      padding: 90px 20px;
+      text-align: center;
+    }
+
+    /* CARDS */
+    .card {
+      border: none;
+      border-radius: 18px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    }
+
+    /* BUTTON */
+    .btn-gold {
+      background-color: #e4aa05;
+      color: #fff;
+      border-radius: 12px;
+      font-weight: 600;
+      padding: 12px;
+    }
+
+    .btn-gold:hover {
+      background-color: #c98b00;
+      color: #fff;
+    }
+
+    /* ICONS */
+    .icon-circle {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ @media (max-width:768px) {
+     .grandeur {
+         font-size: 2.5rem !important;
+     }
+     h4{
+        font-size: 20px !important;
+     }
+
+ }
+
+@media (max-width:425px) {
+    h4{
+        font-size: 15px !important;
+    }
+    
+}

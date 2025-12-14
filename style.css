@@ -1,0 +1,114 @@
+ 
+ body{
+    font-family: 'Playfair Display', serif;
+  }
+ 
+ .gradient1 {
+    background: linear-gradient(135deg, #C08A04, #E0A90A);
+}
+
+.gradient2 {
+    background: linear-gradient(135deg, #4E5B67, #6B7885);
+}
+
+.gradient1:hover {
+    background: linear-gradient(135deg, #A97703, #C08A04);
+}
+
+.gradient2:hover {
+    background: linear-gradient(135deg, #3F4A54, #4E5B67);
+}
+
+header {
+    background-image: url("./Assets//khabat.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+    height: 97vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.overlay:hover {
+    color: #A97703 !important;
+    font-weight: bold !important;
+
+}
+
+.service-card {
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.12);
+}
+
+.icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-yellow {
+    background-color: #A97703;
+    color: white;
+}
+
+.icon-green {
+    background-color: #17B653;
+    color: white;
+}
+
+.icon-blue {
+    background-color: #3379F0;
+    color: white;
+}
+
+.card-couleur {
+background: linear-gradient(135deg, #FDFCE8, #faf9ee32);
+
+}
+.card-couleur1{
+    background: linear-gradient(135deg, #F3FDF5, #effaf13b);
+
+}
+.card-couleur2{
+    background: linear-gradient(135deg, #eff7fff2, #e6f0ff38);
+
+}
+.hover-icon {
+    display: inline-block;
+    transition: transform 0.4s ease; 
+}
+
+.hover-icon:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:768px) {
+    .grandeur {
+        font-size: 2.5rem !important;
+    }
+
+}

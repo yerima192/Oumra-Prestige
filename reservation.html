@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./commun.css">
+    <title>Propos</title>
+</head>
+
+<body>
+    <div class="container-fluid p-0">
+        <nav class="navbar navbar-expand-lg bg-white shadow fixed-top w-100 z-4">
+            <div class="container">
+
+                <div class="d-flex align-items-center py-2">
+                    <span class="fs-4 text-light p-2 rounded-circle fw-bold"
+                        style="background-color: #CD8E02;">OP</span>
+                    <span class="text-black ms-2 fs-5 fw-bold">Oumra Prestige</span>
+                </div>
+
+                <button class="navbar-toggler shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo02">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+
+                    <div class="navbar-nav mx-auto text-center gap-lg-4">
+                        <a class="nav-link overlay  fw-medium" href="./index.html">Accueil</a>
+                        <a class="nav-link overlay fw-medium" href="./propos.html">À propos</a>
+                        <a class="nav-link overlay fw-bold" href="./reservation.html"
+                            style="color: #CD8E02;">Réservation</a>
+                        <a class="nav-link overlay fw-medium" href="./contact.html">Contact</a>
+                    </div>
+
+                    <div class="d-flex flex-column flex-lg-row gap-2 text-center align-items-center">
+
+                        <a href="./connexion.html">
+                            <button class="btn gradient2 text-light px-4 border-0 rounded-5">
+                                Connexion
+                            </button>
+                        </a>
+
+                        <a href="./inscription.html">
+                            <button class="btn gradient1 text-light px-4 border-0 rounded-5">
+                                S'inscrire
+                            </button>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <header class="">
+            <div class="text-center p-2">
+                <h1 class="fw-bold grandeur text-light" style=" font-size: 3rem;">Réservez votre Oumra</h1>
+                <p class="text-light fs-5">Commencez votre voyage spirituel avec nous</p>
+            </div>
+
+        </header>
+
+
+
+        <main>
+            <section class="p-5">
+                <div class="container p-5 shadow rounded-3"
+                    style="max-width: 900px; width: 100%; background-color: #fff;">
+
+
+                    <form>
+                        <div class="d-flex align-items-center mb-4">
+                            <h4 class="d-flex justify-content-center align-items-center px-3 rounded-circle text-light me-3"
+                                style="background-color: #CD8E02; width: 50px; height: 50px;">1</h4>
+                            <h4 class="mb-0 fw-bold">Informations personnelles</h4>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="nom" class="form-label fw-bold">Nom *</label>
+                                <input type="text" class="form-control shadow-none" id="nom" placeholder="Votre Nom">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="prenom" class="form-label fw-bold">Prénom *</label>
+                                <input type="text" class="form-control shadow-none" id="prenom"
+                                    placeholder="Votre Prénom">
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-bold">Email *</label>
+                                <input type="email" class="form-control shadow-none" id="email"
+                                    placeholder="votre.email@exemple.ne">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="tel" class="form-label fw-bold">Téléphone *</label>
+                                <input type="tel" class="form-control shadow-none" id="tel"
+                                    placeholder="+227 80 04 27 06">
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mt-4 py-2">
+                            <h4 class="d-flex justify-content-center align-items-center px-3 rounded-circle text-light me-3"
+                                style="background-color: #CD8E02; width: 50px; height: 50px;">2</h4>
+                            <h4 class="mb-0 fw-bold">Détails du voyage</h4>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="formule" class="form-label fw-bold">Type de formule *</label>
+                                <select class="form-select shadow-none" id="formule">
+                                    <option selected>Choisir une formule</option>
+                                    <option>Formule 1</option>
+                                    <option>Formule 2</option>
+                                    <option>Formule 3</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="duree" class="form-label fw-bold">Durée du séjour *</label>
+                                <select class="form-select shadow-none" id="duree">
+                                    <option selected>Choisir une durée</option>
+                                    <option>1 jour</option>
+                                    <option>2 jours</option>
+                                    <option>3 jours</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Date de départ & Nombre de personnes -->
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="depart" class="form-label fw-bold">Date de départ *</label>
+                                <input type="date" class="form-control shadow-none" id="depart">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="personnes" class="form-label fw-bold">Nombre de personnes *</label>
+                                <input type="number" class="form-control shadow-none" id="personnes" placeholder="1">
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="formule" class="form-label fw-bold">Aéroport de départ *</label>
+                            <select class="form-select shadow-none" id="formule">
+                                <option selected>Options supplémentaires</option>
+                                <option>Formule 1</option>
+                                <option>Formule 2</option>
+                                <option>Formule 3</option>
+                            </select>
+                        </div>
+                        <div class="d-flex align-items-center mt-4 py-2">
+                            <h4 class="d-flex justify-content-center align-items-center px-3 rounded-circle text-light me-3"
+                                style="background-color: #CD8E02; width: 50px; height: 50px;">3</h4>
+                            <h4 class="mb-0 fw-bold">Options supplémentaires</h4>
+                        </div>
+                        <div class="custom-checkbox" style="font-family: sans-serif;">
+                            <div class="d-flex align-items-start ">
+                                <input type="checkbox" id="visa">
+                                <div>
+                                    <h6 class="fw-bold">Assistance visa</h6>
+                                    <span class="text-muted">Nous nous occupons de toutes les démarches administratives
+                                        (+150€)</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start gap-2 mt-3">
+                                <input type="checkbox" id="assurance">
+                                <div>
+                                    <h6 class="fw-bold">Assurance voyage</h6>
+                                    <span class="text-muted">Protection complète pendant votre séjour (+100€)</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start gap-2 mt-3">
+                                <input type="checkbox" id="guide">
+                                <div>
+                                    <h6 class="fw-bold">Guide privé</h6>
+                                    <span class="text-muted">Accompagnement personnalisé exclusif (+500€)</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start gap-2 mt-3">
+                                <input type="checkbox" id="chambre">
+                                <div>
+                                    <h6 class="fw-bold">Chambre Individuelle</h6>
+                                    <span class="text-muted">Supplément chambre single (+300€)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-5">
+                            <label class="form-label fw-bold">
+                                Demandes spéciales ou informations complémentaires
+                            </label>
+                            <textarea class="form-control shadow-none" rows="4"
+                                placeholder="Allergies alimentaires, besoins médicaux, préférences particulières......"></textarea>
+                        </div>
+                        <div class=" py-3 rounded-3 mt-5" style="border: #F8EF9A solid;background-color: #FFFEF5;">
+                            <div class="p-3">
+                                <h5 class="fw-bold">Récapitulatif</h5>
+                                <div class="d-flex justify-content-between ">
+                                    <span class="mt-2">Prix total estimé :</span>
+                                    <span class="fs-2 fw-bold" style="color: #CD8E02;">0€</span>
+
+                                </div>
+                                <p class="text-muted" style="font-size: 14px;">*Prix définitif confirmé après validation
+                                </p>
+
+                            </div>
+                        </div>
+                        <div class="py-3 custom-checkbox d-flex gap-1 justify-content-start align-items-center">
+                            <input type="checkbox" id="chambre">
+                            <p class="" style="font-size: 14px;">J'accepte <a class="text-decoration-none fw-bold"
+                                    href="#" style="color: #CD8E02;">les
+                                    conditions générales de vente</a> et la <a class="text-decoration-none fw-bold"
+                                    href="" style="color: #CD8E02;"> politique de confidentialité</a> *</p>
+
+                        </div>
+                        <div>
+                            <button class="btn gradient1 text-light p-3 border-0 rounded-2 w-100">
+                               Confirmer ma réservation
+                            </button>
+                        </div>
+                        <p class="py-2 text-center mt-3"><i class="bi bi-lock-fill " style="color: #CD8E02;"></i> Paiement sécurisé - Vos données sont protégées</p>
+
+
+                    </form>
+                </div>
+
+
+            </section>
+
+        </main>
+
+
+        <footer class="container-fluid py-4" style="background-color: #202831;">
+            <section class="container">
+                <div class="row gy-5 text-light">
+
+                    <!-- COLONNE 1 -->
+                    <div class="col-12 col-md-3 py-4">
+                        <div class="text-start">
+                            <h6 class=" fw-bold logo" style="color: #CD8E02;">Oumra Prestige</h6>
+                            <p>Votre partenaire de confiance pour un voyage spirituel inoubliable vers La Mecque.</p>
+
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-3 py-4">
+                        <div class="d-flex justify-content-center align-items-start flex-column">
+                            <h6 class="mb-4 fw-bold logo">Liens Rapides</h6>
+                            <a class="text-decoration-none text-start m-1 text-light overlay" href="">Accueil</a>
+                            <a class="text-decoration-none text-start m-1 text-light overlay" href="">À propos</a>
+                            <a class="text-decoration-none text-start m-1 text-light overlay" href="">Réservation</a>
+                            <a class="text-decoration-none text-start m-1 text-light overlay" href="">Contact</a>
+
+                        </div>
+                    </div>
+
+
+                    <!-- COLONNE 2 -->
+
+                    <div class="col-12 col-md-3 py-4">
+                        <div class="d-flex justify-content-center align-items-start flex-column">
+                            <h6 class="mb-4 fw-bold logo">Contact Us</h6>
+                            <div class="d-flex gap-3">
+                                <i class="bi bi-telephone-fill fs-6 text-light"></i>
+                                <p class="lh-sm mb-0"> +227 80042706</p>
+                            </div>
+                            <div class="d-flex gap-3 my-2">
+                                <i class="bi bi-envelope-fill fs-6 text-light"></i>
+                                <p class="lh-sm mb-0">contact@oumraprestige.ne</p>
+                            </div>
+
+                            <div class="d-flex gap-3 my-2">
+                                <i class="bi bi-geo-alt-fill fs-6 text-light"></i>
+                                <p class="lh-sm mb-0">Niamey-Niger</p>
+                            </div>
+
+
+
+
+                        </div>
+                    </div>
+
+                    <!-- COLONNE 3 -->
+
+                    <div class="col-12 col-md-3 py-4">
+                        <div class="d-flex justify-content-center align-items-center flex-column text-center">
+                            <h6 class=" fw-bold logo">Suivez-nous</h6>
+
+                            <div>
+                                <i class="bi bi-facebook fs-5 m-2 hover-icon"></i>
+                                <i class="bi bi-linkedin fs-5 m-2 hover-icon"></i>
+                                <i class="bi bi-instagram fs-5 m-2 hover-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="border" style="border: solid 1px #333 !important;"></div>
+
+                <div class="text-light text-center mt-3">
+                    <p>&copy; 2025 Oumra Prestige. Tous droits réservés.</p>
+                </div>
+            </section>
+        </footer>
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
